@@ -1,0 +1,17 @@
+# Vercel
+.vercel
+.env
+.env.*
+
+# Dependencias
+node_modules/
+
+# Claude Code (config local)
+.claude/
+
+# Sistema / editor
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/

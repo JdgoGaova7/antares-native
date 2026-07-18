@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tienda — Antares Native | Productos naturales</title>
+<meta name="description" content="Compra jabones artesanales, cuidado facial, corporal, capilar y más. Arma tu pedido y finaliza por WhatsApp con Antares Native.">
+<meta name="theme-color" content="#3a4a3f">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- ================= NAV ================= -->
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="index.html" aria-label="Antares Native inicio">
+      <svg viewBox="0 0 64 56" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <g transform="translate(32,42)">
+          <path d="M0 0 C-9 -13 -8 -27 0 -35 C8 -27 9 -13 0 0Z"/>
+          <path transform="rotate(-34)" d="M0 0 C-8 -11 -7 -22 0 -29 C7 -22 8 -11 0 0Z"/>
+          <path transform="rotate(34)" d="M0 0 C-8 -11 -7 -22 0 -29 C7 -22 8 -11 0 0Z"/>
+          <path transform="rotate(-64)" d="M0 0 C-7 -9 -6 -17 0 -23 C6 -17 7 -9 0 0Z"/>
+          <path transform="rotate(64)" d="M0 0 C-7 -9 -6 -17 0 -23 C6 -17 7 -9 0 0Z"/>
+        </g>
+        <path d="M11 47 Q32 57 53 47"/>
+      </svg>
+      <span class="brand-txt">
+        <span class="brand-name">Antares</span>
+        <span class="brand-sub">Native</span>
+      </span>
+    </a>
+    <nav class="nav-links" aria-label="Principal">
+      <a href="index.html">Inicio</a>
+      <a href="index.html#filosofia">Filosofía</a>
+      <a href="index.html#impacto">Por qué natural</a>
+      <a href="productos.html">Tienda</a>
+      <a href="index.html#contacto">Contacto</a>
+    </nav>
+    <div class="nav-cta">
+      <button class="btn btn-ghost btn-sm cart-btn" data-open-cart aria-label="Abrir carrito">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+        <span>Carrito</span>
+        <span class="count">0</span>
+      </button>
+      <button class="nav-toggle" aria-label="Abrir menú"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- ================= HERO TIENDA ================= -->
+<section class="shop-hero">
+  <div class="wrap">
+    <span class="eyebrow reveal">Nuestra tienda</span>
+    <h1 class="reveal d1">Cosmética natural para cada ritual</h1>
+    <p class="lead reveal d2">Elige tus productos y presentaciones, ajústalos a tu gusto y finaliza tu pedido por WhatsApp en un solo toque. 🌿</p>
+  </div>
+</section>
+
+<!-- ================= FILTROS ================= -->
+<div class="filters">
+  <div class="wrap">
+    <div class="filters-inner" id="filters"><!-- chips por JS --></div>
+  </div>
+</div>
+
+<!-- ================= CATÁLOGO ================= -->
+<main class="wrap" id="catalog" style="padding-bottom:clamp(56px,9vw,110px)"><!-- secciones por JS --></main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="brand">
+          <svg viewBox="0 0 64 56" width="34" height="34" fill="none" stroke="var(--sage-soft)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <g transform="translate(32,42)">
+              <path d="M0 0 C-9 -13 -8 -27 0 -35 C8 -27 9 -13 0 0Z"/>
+              <path transform="rotate(-34)" d="M0 0 C-8 -11 -7 -22 0 -29 C7 -22 8 -11 0 0Z"/>
+              <path transform="rotate(34)" d="M0 0 C-8 -11 -7 -22 0 -29 C7 -22 8 -11 0 0Z"/>
+              <path transform="rotate(-64)" d="M0 0 C-7 -9 -6 -17 0 -23 C6 -17 7 -9 0 0Z"/>
+              <path transform="rotate(64)" d="M0 0 C-7 -9 -6 -17 0 -23 C6 -17 7 -9 0 0Z"/>
+            </g>
+            <path d="M11 47 Q32 57 53 47"/>
+          </svg>
+          <span class="brand-txt"><span class="brand-name">Antares</span><span class="brand-sub">Native</span></span>
+        </div>
+        <p style="margin-top:16px; max-width:34ch; font-size:.92rem;">Cosmética natural artesanal, elaborada con amor por un equipo de mujeres en el Valle del Cauca.</p>
+        <div class="socials">
+          <a href="https://instagram.com/antaresnative" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+          <a href="https://facebook.com/AntaresNative" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3V6h-3c-1.66 0-3 1.34-3 3v2H9v3h2v6h3v-6h2.5l.5-3H14V9z"/></svg></a>
+          <a data-wa target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.47 14.38c-.3-.15-1.73-.85-2-.95-.27-.1-.46-.15-.66.15-.2.3-.76.95-.93 1.15-.17.2-.34.22-.63.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.05-.17-.3-.02-.46.13-.61.13-.13.3-.34.44-.51.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.66-1.6-.9-2.19-.24-.57-.48-.5-.66-.5l-.56-.01c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.73-.71 1.98-1.39.24-.68.24-1.27.17-1.39-.07-.12-.27-.2-.56-.34zM12 2a10 10 0 0 0-8.6 15.05L2 22l5.08-1.33A10 10 0 1 0 12 2z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Explora</h4>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="index.html#filosofia">Filosofía</a></li>
+          <li><a href="index.html#impacto">Por qué natural</a></li>
+          <li><a href="productos.html">Tienda</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li><a data-wa target="_blank" rel="noopener">WhatsApp: +57 301 199 5004</a></li>
+          <li><a href="mailto:antaresnative21@gmail.com">antaresnative21@gmail.com</a></li>
+          <li>Roldanillo, Valle del Cauca</li>
+          <li>Colombia 🇨🇴</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year></span> Antares Native · Hecho con amor y naturaleza.</span>
+      <span>¡Gracias por sumarte al cambio! 🌱</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ================= CARRITO ================= -->
+<div class="overlay" id="overlay"></div>
+<aside class="cart" id="cart" aria-label="Carrito de compras">
+  <div class="cart-head">
+    <h3>Tu pedido</h3>
+    <button class="cart-close" id="cart-close" aria-label="Cerrar carrito">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+  </div>
+  <div class="cart-items" id="cart-items"><!-- items por JS --></div>
+  <div class="cart-foot" id="cart-foot" hidden>
+    <div class="cart-total">
+      <span class="t">Total estimado</span>
+      <span class="v" id="cart-total-val">$0</span>
+    </div>
+    <p class="cart-note">El valor no incluye envío. Coordinamos el envío y el pago contigo por WhatsApp.</p>
+    <button class="btn btn-wa btn-block" id="cart-checkout">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.73-.85-2-.95-.27-.1-.46-.15-.66.15-.2.3-.76.95-.93 1.15-.17.2-.34.22-.63.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.05-.17-.3-.02-.46.13-.61.13-.13.3-.34.44-.51.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.66-1.6-.9-2.19-.24-.57-.48-.5-.66-.5l-.56-.01c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.73-.71 1.98-1.39.24-.68.24-1.27.17-1.39-.07-.12-.27-.2-.56-.34zM12 2a10 10 0 0 0-8.6 15.05L2 22l5.08-1.33A10 10 0 1 0 12 2z"/></svg>
+      Finalizar pedido por WhatsApp
+    </button>
+  </div>
+</aside>
+
+<!-- Botón carrito flotante (móvil) -->
+<button class="wa-float cart-btn" data-open-cart aria-label="Abrir carrito" style="background:var(--forest)">
+  <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+  <span class="count">0</span>
+</button>
+
+<!-- Toast -->
+<div class="toast" id="toast">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+  <span id="toast-msg"></span>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+<script src="js/shop.js"></script>
+<script>
+  /* Toast helper compartido */
+  (function () {
+    const t = document.getElementById("toast");
+    const m = document.getElementById("toast-msg");
+    let timer;
+    window.toast = function (msg) {
+      m.textContent = msg; t.classList.add("show");
+      clearTimeout(timer); timer = setTimeout(() => t.classList.remove("show"), 2000);
+    };
+  })();
+</script>
+</body>
+</html>
