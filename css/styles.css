@@ -2,14 +2,14 @@
    Antares Native — Estilos
    ============================================================ */
 :root{
-  --sage:       #a2b184;
-  --sage-soft:  #c9d2b0;
-  --sage-tint:  #e9edda;
-  --sage-deep:  #5e6f42;
-  --forest:     #2c3d2e;
-  --forest-2:   #1f2c21;
-  --cream:      #f8f5ec;
-  --cream-2:    #f1ebda;
+  --sage:       #9fc182;
+  --sage-soft:  #c7dcac;
+  --sage-tint:  #e8f1db;
+  --sage-deep:  #5a7c40;
+  --forest:     #2f4b32;
+  --forest-2:   #21391f;
+  --cream:      #f8f6ee;
+  --cream-2:    #eef2e2;
   --sand:       #e6dcc4;
   --gold:       #c1a24e;
   --gold-soft:  #e0ca8e;
@@ -29,8 +29,8 @@
   --r:          18px;
   --r-lg:       28px;
   --maxw:       1200px;
-  --serif:      "Fraunces", Georgia, "Times New Roman", serif;
-  --sans:       "Jost", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --serif:      "Marcellus", Georgia, "Times New Roman", serif;
+  --sans:       "Poppins", system-ui, -apple-system, "Segoe UI", sans-serif;
   --ease:       cubic-bezier(.22,.61,.36,1);
 }
 
@@ -47,8 +47,8 @@ button{ font-family:inherit; cursor:pointer; border:none; background:none; color
 ul{ list-style:none; }
 
 h1,h2,h3,h4{ font-family:var(--serif); font-weight:400; line-height:1.12; color:var(--forest-2); letter-spacing:.2px; }
-.accent{ font-style:italic; color:var(--gold-deep); }
-.script{ font-family:var(--serif); font-style:italic; font-weight:400; }
+.accent{ color:var(--gold-deep); }
+.script{ font-family:var(--sans); font-style:italic; font-weight:400; }
 
 .wrap{ width:100%; max-width:var(--maxw); margin-inline:auto; padding-inline:clamp(18px,5vw,44px); }
 .section{ padding-block:clamp(56px,9vw,110px); }
@@ -150,7 +150,7 @@ h1,h2,h3,h4{ font-family:var(--serif); font-weight:400; line-height:1.12; color:
 .philo-media img:first-child{ margin-top:34px; }
 .philo-copy h2{ font-size:clamp(1.9rem,4vw,2.9rem); }
 .philo-copy p{ margin-top:16px; color:var(--muted); }
-.sign{ font-family:var(--serif); font-style:italic; font-size:1.3rem; color:var(--gold-deep); margin-top:22px; }
+.sign{ font-family:var(--sans); font-style:italic; font-weight:400; font-size:1.12rem; color:var(--gold-deep); margin-top:22px; }
 
 /* ---------- Impacto (beneficios) ---------- */
 .impact{ background:linear-gradient(180deg, var(--cream), var(--cream-2)); }
